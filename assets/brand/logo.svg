@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="ai-robot-escort logo">
+  <rect width="160" height="160" rx="36" fill="#0B2540"/>
+  <g fill="#1B3B5E" stroke="#0B2540" stroke-width="4">
+    <rect x="22" y="70" width="38" height="26" rx="4"/>
+    <rect x="62" y="70" width="38" height="26" rx="4"/>
+    <rect x="102" y="70" width="38" height="26" rx="4"/>
+    <rect x="22" y="98" width="38" height="26" rx="4"/>
+    <rect x="62" y="98" width="38" height="26" rx="4" fill="#24496F"/>
+    <rect x="102" y="98" width="38" height="26" rx="4"/>
+  </g>
+  <path d="M66 103 L78 110 L74 116 L88 121" fill="none" stroke="#FF3F58" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M81 22 C67 22 57 32 57 45 C57 61 81 82 81 82 C81 82 105 61 105 45 C105 32 95 22 81 22 Z" fill="#18CDB5"/>
+  <circle cx="81" cy="45" r="9" fill="#0B2540"/>
+</svg>
