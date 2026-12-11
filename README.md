@@ -32,24 +32,14 @@
 - **위치와 근거**: 오도메트리와 GPS로 위치를 붙이고, 같은 지점을 반복 관측해 확정하며 현장 사진을 첨부합니다.
 - **대시보드와 신고서**: 지도, 점검 이력, 지점별 근거를 웹에서 보고 신고서로 내보냅니다.
 
-## 결과
+## v1 지켜줄개 구조
 
-<table>
-  <tr>
-    <td width="50%"><img src="docs/images/detection.jpg" alt="현장 영상 손상 탐지 결과"></td>
-    <td width="50%"><img src="docs/images/robot_setup.png" alt="로봇 깊이 카메라 설치와 측정 구간"></td>
-  </tr>
-  <tr>
-    <td align="center">현장 영상에서 찾은 손상 영역과 높이 차이</td>
-    <td align="center">깊이 카메라 설치와 단차 측정 구간 (0.4–1.4 m)</td>
-  </tr>
-</table>
+<p align="center"><img src="docs/images/jikyeojulgae_architecture.svg" width="100%" alt="지켜줄개 시스템 구조: Flutter 앱의 화면 상태 전환과 카카오 지도, 내장 지도 전환"></p>
 
-**현장 데이터로 추가 학습한 효과**: 공공 데이터만으로 학습한 모델보다 전체 손상 탐지율이 25.9%에서 34.0%로 올랐습니다 (파손 +18.4%p, 결손 +24.3%p).
+사용자가 출발지와 목적지를 고르면 경로를 확인하고, 로봇을 인식한 뒤 동행을 시작합니다. 동행 중에는 언제든 도움을 요청할 수 있고, 도착하면 평가를 남깁니다.
+지도는 카카오 지도를 쓰며, 키가 없거나 인증에 실패하면 앱에 그려 넣은 내장 지도로 바뀝니다.
 
-<p align="center"><img src="docs/images/finetune.jpg" width="90%" alt="현장 데이터 적용 전후 손상 탐지 성능 비교"></p>
-
-## 시스템 구조
+## v2 StepMap 구조
 
 <p align="center"><img src="docs/images/architecture.png" width="100%" alt="StepMap 시스템 구조: 센서, 로봇 탑재 처리, 위험도 판정, 대시보드"></p>
 
