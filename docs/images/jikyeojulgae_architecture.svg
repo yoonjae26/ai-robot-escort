@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B7590"/></marker>
+  </defs>
+  <rect width="1200" height="640" fill="#F5F8FB"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#0B2540">지켜줄개 시스템 구조 (v1)</text>
+  <text x="40" y="88" font-size="15" fill="#5B7590">Flutter 안심동행 앱 · Android / iOS / Web</text>
+
+  <!-- user -->
+  <rect x="40" y="250" width="150" height="110" rx="14" fill="#fff" stroke="#0B2540" stroke-width="2"/>
+  <text x="115" y="295" font-size="19" font-weight="700" fill="#0B2540" text-anchor="middle">사용자</text>
+  <text x="115" y="322" font-size="14" fill="#5B7590" text-anchor="middle">휴대폰 · 웹 브라우저</text>
+  <line x1="190" y1="305" x2="238" y2="305" stroke="#5B7590" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- app frame -->
+  <rect x="240" y="120" width="920" height="480" rx="18" fill="#fff" stroke="#9FB3C8" stroke-dasharray="7 6" stroke-width="1.5"/>
+  <text x="262" y="150" font-size="15" font-weight="700" fill="#5B7590">Flutter 앱 (lib/)</text>
+
+  <!-- main -->
+  <rect x="265" y="170" width="250" height="80" rx="12" fill="#E8F9F6" stroke="#18CDB5" stroke-width="2"/>
+  <text x="390" y="204" font-size="17" font-weight="700" fill="#0B2540" text-anchor="middle">main.dart · MyApp</text>
+  <text x="390" y="230" font-size="13.5" fill="#33506B" text-anchor="middle">진입점 · 네이비/민트 테마</text>
+  <line x1="390" y1="250" x2="390" y2="285" stroke="#5B7590" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- prototype state -->
+  <rect x="265" y="288" width="560" height="290" rx="12" fill="#0B2540"/>
+  <text x="290" y="322" font-size="17" font-weight="700" fill="#fff">prototype.dart · 화면과 동행 상태</text>
+  <text x="290" y="346" font-size="13.5" fill="#9FC7D9">Journey 상태 전환 (go)</text>
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="290" y="362" width="96" height="40" rx="20" fill="#18CDB5"/><text x="338" y="387" fill="#0B2540">홈</text>
+    <rect x="418" y="362" width="96" height="40" rx="20" fill="#18CDB5"/><text x="466" y="387" fill="#0B2540">경로 확인</text>
+    <rect x="546" y="362" width="110" height="40" rx="20" fill="#18CDB5"/><text x="601" y="387" fill="#0B2540">로봇 인식</text>
+    <rect x="688" y="362" width="110" height="40" rx="20" fill="#18CDB5"/><text x="743" y="387" fill="#0B2540">동행 중</text>
+    <rect x="688" y="438" width="110" height="40" rx="20" fill="#18CDB5"/><text x="743" y="463" fill="#0B2540">도착 · 평가</text>
+    <rect x="546" y="438" width="110" height="40" rx="20" fill="#FF3F58"/><text x="601" y="463" fill="#fff">도움 요청</text>
+  </g>
+  <g stroke="#9FC7D9" stroke-width="2" fill="none">
+    <line x1="386" y1="382" x2="414" y2="382" marker-end="url(#a)"/>
+    <line x1="514" y1="382" x2="542" y2="382" marker-end="url(#a)"/>
+    <line x1="656" y1="382" x2="684" y2="382" marker-end="url(#a)"/>
+    <line x1="743" y1="402" x2="743" y2="434" marker-end="url(#a)"/>
+    <path d="M705 404 L650 437" marker-end="url(#a)"/>
+    <path d="M620 437 L688 397" marker-end="url(#a)"/>
+  </g>
+  <text x="290" y="510" font-size="13.5" fill="#CFE0EC">로봇 인식: 접근 → 스캔 → 인식 완료 (VerifyPhase, 타이머 모의)</text>
+  <text x="290" y="534" font-size="13.5" fill="#CFE0EC">이용 내역 · 평가: 메모리 저장 (trips), 재실행하면 초기화</text>
+  <text x="290" y="558" font-size="13.5" fill="#CFE0EC">탭: 홈 · 이용 내역 · 내 정보</text>
+
+  <!-- map -->
+  <line x1="825" y1="330" x2="868" y2="230" stroke="#5B7590" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="825" y1="450" x2="868" y2="470" stroke="#5B7590" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="870" y="170" width="265" height="130" rx="12" fill="#E8F9F6" stroke="#18CDB5" stroke-width="2"/>
+  <text x="1002" y="204" font-size="17" font-weight="700" fill="#0B2540" text-anchor="middle">kakao_route_map.dart</text>
+  <text x="1002" y="230" font-size="13.5" fill="#33506B" text-anchor="middle">카카오 지도 + 민트 경로</text>
+  <text x="1002" y="252" font-size="13.5" fill="#33506B" text-anchor="middle">실시간 동행 위치</text>
+  <text x="1002" y="278" font-size="12.5" fill="#5B7590" text-anchor="middle">키는 --dart-define 으로 전달</text>
+  <text x="1012" y="350" font-size="13.5" font-weight="700" fill="#FF3F58">키 없음 · 인증 실패 시</text><text x="1012" y="370" font-size="13.5" font-weight="700" fill="#FF3F58">내장 지도로 전환</text>
+  <line x1="1002" y1="302" x2="1002" y2="408" stroke="#FF3F58" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+  <rect x="870" y="410" width="265" height="130" rx="12" fill="#fff" stroke="#9FB3C8" stroke-width="2"/>
+  <text x="1002" y="444" font-size="17" font-weight="700" fill="#0B2540" text-anchor="middle">scene.dart</text>
+  <text x="1002" y="470" font-size="13.5" fill="#33506B" text-anchor="middle">내장 지도 (RoutePainter)</text>
+  <text x="1002" y="492" font-size="13.5" fill="#33506B" text-anchor="middle">로봇 일러스트 (CompanionPainter)</text>
+  <text x="1002" y="518" font-size="12.5" fill="#5B7590" text-anchor="middle">자체 벡터 드로잉</text>
+
+  <!-- test -->
+  <rect x="40" y="420" width="150" height="90" rx="14" fill="#fff" stroke="#9FB3C8" stroke-width="1.5"/>
+  <text x="115" y="455" font-size="15" font-weight="700" fill="#0B2540" text-anchor="middle">widget_test.dart</text>
+  <text x="115" y="480" font-size="13" fill="#5B7590" text-anchor="middle">동행 흐름 · 작은 화면</text>
+  <text x="115" y="498" font-size="13" fill="#5B7590" text-anchor="middle">위치 선택 검사</text>
+</svg>
