@@ -1,0 +1,6 @@
+data/
+logs/
+outputs/
+tests/
+robot/
+**/__pycache__
